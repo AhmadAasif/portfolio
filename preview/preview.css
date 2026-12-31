@@ -1,0 +1,5 @@
+@import url("./app/globals.css");
+.scene-canvas{width:min(100%,440px);height:auto;aspect-ratio:1;position:relative;border-radius:48%;background:radial-gradient(ellipse at 34% 28%,rgba(216,231,255,.95) 0 2%,rgba(119,158,239,.92) 9%,rgba(48,82,159,.92) 35%,rgba(12,25,57,.97) 63%,rgba(7,9,13,0) 70%);box-shadow:inset -24px -26px 60px rgba(3,8,24,.85),inset 12px 10px 36px rgba(175,198,255,.38),0 24px 65px rgba(41,73,150,.28);transform:rotate(-12deg);animation:preview-drift 7s ease-in-out infinite alternate}
+.scene-canvas:after{content:"";position:absolute;inset:12%;border-radius:50%;border:1px solid rgba(174,196,250,.22);transform:rotate(27deg) scaleX(1.28);box-shadow:0 0 42px rgba(90,131,225,.15)}
+@keyframes preview-drift{from{transform:rotate(-12deg) translateY(-5px)}to{transform:rotate(-6deg) translateY(6px)}}
+@media(prefers-reduced-motion:reduce){.scene-canvas{animation:none}}
